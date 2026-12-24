@@ -36,6 +36,12 @@
     "script:create:ui": "hygen generator ui-component",
     "release": "node ./scripts/release.mjs"
   },
+  "pnpm": {
+    "overrides": {
+      "@vueuse/shared": "10.11.1",
+      "@vueuse/core": "10.11.1"
+    }
+  },
   "dependencies": {
     "@it-tools/bip39": "^0.0.4",
     "@it-tools/oggen": "^1.3.0",
@@ -136,10 +142,7 @@
     "hygen": "^6.2.11",
     "jsdom": "^22.0.0",
     "less": "^4.1.3",
-    "potrace": "^2.1.8",
     "prettier": "^3.0.0",
-    "sharp": "^0.35.6",
-    "to-ico": "^1.1.5",
     "typescript": "~5.2.0",
     "unocss": "^0.65.1",
     "unocss-preset-scrollbar": "^0.2.1",
